@@ -18,42 +18,21 @@
 
 Soy desarrollador de software **Full Stack** apasionado por construir aplicaciones web completas y entender cómo se comportan en producción: desde interfaces intuitivas hasta la infraestructura que las soporta.
 
-- 👨‍💻 Especialización en **Frontend y Backend** con JavaScript.
+- 👨‍💻 Especialización en **Frontend y Backend**.
 - 🐳 Experiencia en **despliegue y orquestación** de aplicaciones con Docker y Kubernetes.
 - 📊 Análisis de **rendimiento, escalabilidad y eficiencia** de aplicaciones bajo distintas cargas.
 - 🤝 Experiencia en **proyectos colaborativos** con Git y GitHub.
-- 📚 Comprometido con el **aprendizaje continuo**.
+- 📚 Comprometido con el **aprendizaje continuo** y la mejora constante de mis habilidades.
 
 ---
 
-## ⭐ Proyecto destacado
+## ⭐ Proyectos
 
 ### 📊 [Análisis del comportamiento de aplicaciones](https://github.com/invotiris/comportamiento-aplicaciones)
 
 &gt; 🔬 **Proyecto individual** — Análisis comparativo del rendimiento de la aplicación **Covagro SII** desplegada bajo **Docker Compose vs Kubernetes**, variando el número de réplicas y nodos, para medir el impacto real del entorno de despliegue.
 
 El objetivo es observar y cuantificar métricas clave como el **tiempo medio de respuesta** y el **throughput** bajo diferentes cargas, y extraer conclusiones sobre la **escalabilidad y eficiencia** de la aplicación.
-
-**Arquitectura del estudio:**
-
-┌─────────────────────────────────────────────────────────┐
-│                 JMeter (carga sintética)                │
-└──────────────┬──────────────────────────┬───────────────┘
-│                          │
-┌─────────▼──────────┐    ┌──────────▼──────────┐
-│   Docker Compose   │    │    Kubernetes       │
-│   (1 máquina)      │    │  kind: 1 y 2 nodos  │
-└─────────┬──────────┘    │  réplicas: 1, 2, 3 │
-│               └──────────┬──────────┘
-┌─────────▼──────────────────────────▼──────────┐
-│        API Django REST + React/Vite (Nginx)   │
-└───────────────────────┬───────────────────────┘
-│
-┌─────────────▼──────────────┐
-│  Jupyter: análisis y       │
-│  conclusiones comparativas │
-└────────────────────────────┘
-
 
 **Lo que hice:**
 
@@ -65,25 +44,22 @@ El objetivo es observar y cuantificar métricas clave como el **tiempo medio de 
 
 `Tecnologías:` Docker · Docker Compose · Kubernetes (kind) · Django REST Framework · React/Vite · Nginx · JMeter · Jupyter Notebook
 
----
+### 🗓️ [SmartBooking](https://github.com/invotiris) — Plataforma de reservas
+> Sistema de reservas desarrollado en equipo, con foco en una experiencia de usuario fluida y segura.
 
-## 📂 Otros proyectos
+- 🔐 Diseño e implementación del **módulo de autenticación** (frontend + backend).
+- 📝 Desarrollo completo del **registro de usuarios (Sign Up)**.
+- 🔑 Implementación del **inicio de sesión (Login)** con validación de credenciales.
 
-### 🗓️ SmartBooking — Plataforma de reservas
-> Sistema de reservas desarrollado en equipo.
-
-- 🔐 Desarrollo del módulo de **autenticación** (frontend + backend).
-- 📝 Implementación del **registro de usuarios (Sign Up)** e **inicio de sesión (Login)**.
-
-### 🌱 Ecomarket — Plataforma de comercio electrónico
-> Proyecto colaborativo de e-commerce Full Stack.
+### 🌱 [Ecomarket](https://github.com/invotiris) — Plataforma de comercio electrónico
+> Proyecto colaborativo de e-commerce con arquitectura Full Stack.
 
 - ⚙️ Desarrollo **Full Stack** del módulo de autenticación.
-- 🎨 Interfaces de registro e inicio de sesión + lógica de autenticación en el backend.
+- 🎨 Creación de las **interfaces de registro e inicio de sesión**.
+- 🧠 Implementación de la **lógica de autenticación en el backend**.
 
-### 🌾 Covagro — Sitio web para microempresa agrícola
-> Aplicación web para una microempresa de insumos agrícolas.
-> *(Base de mi proyecto de análisis de rendimiento: la misma app desplegada y sometida a carga.)*
+### 🌾 [Covagro](https://github.com/invotiris) — Sitio web para microempresa agrícola
+> Aplicación web para una microempresa de insumos agrícolas, orientada a su presencia digital.
 
 ---
 
@@ -134,7 +110,7 @@ El objetivo es observar y cuantificar métricas clave como el **tiempo medio de 
 ## 📫 Conecta conmigo
 
 <p align="center">
-  💼 ¿Buscas a alguien que no solo desarrolle, sino que también mida y optimice cómo se comporta tu aplicación? <b>¡Hablemos!</b><br><br>
+  💼 ¿Buscas a alguien que transforme ideas en soluciones tecnológicas? <b>¡Hablemos!</b><br><br>
   <a href="https://github.com/invotiris"><img src="https://img.shields.io/badge/GitHub-@invotiris-181717?style=for-the-badge&logo=github"></a>
 </p>
 
