@@ -112,6 +112,7 @@ El objetivo es observar y cuantificar métricas clave como el **tiempo medio de 
 <p align="center">
   💼 ¿Buscas a alguien que transforme ideas en soluciones tecnológicas? <b>¡Hablemos!</b><br><br>
   <a href="https://github.com/invotiris"><img src="https://img.shields.io/badge/GitHub-@invotiris-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://www.linkedin.com/in/pedrotavera"><img src="https://img.shields.io/badge/LinkedIn-Pedro--Tavera-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
