@@ -1,6 +1,6 @@
 <!-- Encabezado -->
 <h1 align="center">¡Hola! 👋 Soy Pedro Julian Tavera Cortez</h1>
-<h3 align="center">Desarrollador Full Stack | Construyendo soluciones web de principio a fin</h3>
+<h3 align="center">Ingeniero de sistemas | Desarrollador Full Stack | Construyendo soluciones web de principio a fin</h3>
 
 <p align="center">
   <a href="https://github.com/invotiris">
@@ -43,6 +43,16 @@ El objetivo es observar y cuantificar métricas clave como el **tiempo medio de 
 - 🧪 **Escenarios probados:** Docker Compose / Kubernetes 1 nodo / Kubernetes 2 nodos × 1, 2 y 3 réplicas.
 
 `Tecnologías:` Docker · Docker Compose · Kubernetes (kind) · Django REST Framework · React/Vite · Nginx · JMeter · Jupyter Notebook
+
+### 🔬 [Clasificación de lesiones de cáncer de próstata con grafos en MRI — Trabajo de grado](https://noesis.uis.edu.co/handle/20.500.14071/48813)
+> Desarrollo junto a un equipo, bajo dirección académica, de un **pipeline de redes neuronales de grafos (GAT)** que clasifica lesiones de cáncer de próstata clínicamente significativas en resonancia magnética biparamétrica, integrando el contexto perilesional. — Grupo de investigación BIVL2AB (UIS)
+
+- 🧬 Preparación de datos de imagen de **1.500 estudios PI-CAI** (remuestreo, recorte, normalización min-max).
+- 🔲 Segmentación de regiones con **superpíxeles SLIC** y extracción de características radiómicas de primer orden por región y secuencia.
+- 🕸️ Integración de regiones en un **grafo** para clasificación con Graph Attention Networks (GAT).
+
+`Tecnologías:` Python · Deep Learning · GNN (GAT) · Procesamiento de imágenes médicas
+
 
 ### 🗓️ [SmartBooking](https://github.com/invotiris) — Plataforma de reservas
 > Sistema de reservas desarrollado en equipo, con foco en una experiencia de usuario fluida y segura.
