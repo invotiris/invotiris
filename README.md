@@ -1,4 +1,4 @@
-¡Hola! 👋 Soy invotiris
+¡Hola! 👋 Soy Pedro Julian Tavera Cortez
 
 💻 Desarrollador de software interesado en el desarrollo de aplicaciones web, la construcción de soluciones tecnológicas y el aprendizaje continuo.
 
