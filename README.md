@@ -1,19 +1,19 @@
-&lt;!-- Encabezado --&gt;
-&lt;h1 align="center"&gt;¡Hola! 👋 Soy Pedro Julian Tavera Cortez&lt;/h1&gt;
-&lt;h3 align="center"&gt;Desarrollador Full Stack | Análisis de rendimiento y despliegue con Docker & Kubernetes&lt;/h3&gt;
+<!-- Encabezado -->
+<h1 align="center">¡Hola! 👋 Soy Pedro Julian Tavera Cortez</h1>
+<h3 align="center">Desarrollador Full Stack | Construyendo soluciones web de principio a fin</h3>
 
-&lt;p align="center"&gt;
-  &lt;a href="https://github.com/invotiris"&gt;
-    &lt;img src="https://img.shields.io/badge/GitHub-invotiris-181717?style=for-the-badge&logo=github" alt="GitHub"&gt;
-  &lt;/a&gt;
-  &lt;!-- ✏️ Agrega tu LinkedIn y correo --&gt;
-  &lt;a href="https://www.linkedin.com/in/TU-USUARIO"&gt;
-    &lt;img src="https://img.shields.io/badge/LinkedIn-TU--USUARIO-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"&gt;
-  &lt;/a&gt;
-  &lt;a href="mailto:TU-CORREO@ejemplo.com"&gt;
-    &lt;img src="https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&logo=gmail" alt="Email"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://github.com/invotiris">
+    <img src="https://img.shields.io/badge/GitHub-invotiris-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <!-- ✏️ Agrega tu LinkedIn, correo o portafolio -->
+  <a href="https://www.linkedin.com/in/TU-USUARIO">
+    <img src="https://img.shields.io/badge/LinkedIn-TU--USUARIO-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="mailto:TU-CORREO@ejemplo.com">
+    <img src="https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&logo=gmail" alt="Email">
+  </a>
+</p>
 
 ---
 
