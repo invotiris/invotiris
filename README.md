@@ -7,11 +7,8 @@
     <img src="https://img.shields.io/badge/GitHub-invotiris-181717?style=for-the-badge&logo=github" alt="GitHub">
   </a>
   <!-- ✏️ Agrega tu LinkedIn, correo o portafolio -->
-  <a href="https://www.linkedin.com/in/TU-USUARIO">
+  <a href="https://www.linkedin.com/in/pedrotavera">
     <img src="https://img.shields.io/badge/LinkedIn-TU--USUARIO-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-  </a>
-  <a href="mailto:TU-CORREO@ejemplo.com">
-    <img src="https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&logo=gmail" alt="Email">
   </a>
 </p>
 
