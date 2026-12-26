@@ -99,10 +99,11 @@ El objetivo es observar y cuantificar métricas clave como el **tiempo medio de 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=invotiris&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub">
+  <img src="https://github-stats-extended.vercel.app/api?username=invotiris&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub">
 </p>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=invotiris&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=invotiris&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados">
 </p>
 
 ---
