@@ -47,16 +47,16 @@ El objetivo es observar y cuantificar métricas clave como el **tiempo medio de 
 ### 🗓️ [SmartBooking](https://github.com/invotiris) — Plataforma de reservas
 > Sistema de reservas desarrollado en equipo, con foco en una experiencia de usuario fluida y segura.
 
-- 🔐 Diseño e implementación del **módulo de autenticación** (frontend + backend).
-- 📝 Desarrollo completo del **registro de usuarios (Sign Up)**.
-- 🔑 Implementación del **inicio de sesión (Login)** con validación de credenciales.
+- 🔐 Participación en el desarrollo de una plataforma de reservas, contribuyendo a la implementación del módulo de autenticación de usuarios.
+- 📝 Desarrollo del frontend para los formularios de registro (Sign Up) e inicio de sesión (Login).
+- 🔑 Implementación de la lógica del backend para el registro y autenticación de usuarios, integrando los componentes frontend y backend.
 
 ### 🌱 [Ecomarket](https://github.com/invotiris) — Plataforma de comercio electrónico
 > Proyecto colaborativo de e-commerce con arquitectura Full Stack.
 
-- ⚙️ Desarrollo **Full Stack** del módulo de autenticación.
-- 🎨 Creación de las **interfaces de registro e inicio de sesión**.
-- 🧠 Implementación de la **lógica de autenticación en el backend**.
+- ⚙️ Participación en el desarrollo de una plataforma de comercio electrónico.
+- 🎨 Construcción de las interfaces de registro e inicio de sesión de usuarios y la interfaz de administrador para la gestión de productos y usuarios.
+- 🧠 Desarrollo del backend para gestionar el registro y autenticación de usuarios e integración con el frontend.
 
 ### 🌾 [Covagro](https://github.com/invotiris) — Sitio web para microempresa agrícola
 > Aplicación web para una microempresa de insumos agrícolas, orientada a su presencia digital.
